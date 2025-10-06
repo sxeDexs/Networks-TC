@@ -1,0 +1,323 @@
+R8
+GuiRouter
+397,147
+true
+4
+cua0|1|null|100.00
+eth0|0|R3-TO-R8|100.0|15:84:58:11:4D:B1|true
+eth1|0|R8-TO-R7|100.0|60:BE:C1:A0:4C:B5|true
+ser0|4|null|100.00|400000
+#config
+hostname R8
+no interface ser0 shutdown
+interface eth1 mac-address 32:B4:78:78:70:C6
+interface eth1 ip address 172.1.1.21 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 72:99:9C:3C:6C:A4
+interface eth0 ip address 172.1.1.18 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R7
+GuiRouter
+477,148
+true
+4
+cua0|1|null|100.00
+eth0|0|R8-TO-R7|100.0|1A:78:60:84:1C:1B|true
+eth1|0|R7-TO-R6|100.0|36:32:B0:51:B0:A7|true
+ser0|4|null|100.00|400000
+#config
+hostname R7
+no interface ser0 shutdown
+interface eth1 mac-address 5D:B7:71:9C:36:98
+interface eth1 ip address 172.1.1.25 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address C1:7F:92:B4:14:8E
+interface eth0 ip address 172.1.1.22 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R6
+GuiRouter
+563,146
+true
+4
+cua0|1|null|100.00
+eth0|0|R7-TO-R6|100.0|C2:53:8F:17:6A:3E|true
+eth1|0|R5-TO-R6|100.0|94:5E:9F:4C:3A:81|true
+ser0|4|null|100.00|400000
+#config
+hostname R6
+no interface ser0 shutdown
+interface eth1 mac-address B3:82:72:BB:C1:C7
+interface eth1 ip address 172.1.1.29 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 9E:5C:51:9C:AE:95
+interface eth0 ip address 172.1.1.26 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R5
+GuiRouter
+645,146
+true
+4
+cua0|1|null|100.00
+eth0|0|R4-TO-R5|100.0|B4:AA:2C:3B:66:4B|true
+eth1|0|R5-TO-R6|100.0|A6:C0:13:73:A5:BC|true
+ser0|4|null|100.00|400000
+#config
+hostname R5
+no interface ser0 shutdown
+interface eth1 mac-address 7F:C7:23:4F:5A:36
+interface eth1 ip address 172.1.1.30 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 4B:8D:BA:A2:16:8F
+interface eth0 ip address 172.1.1.33 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R4
+GuiRouter
+734,143
+true
+4
+cua0|1|null|100.00
+eth0|0|R4-TO-R9|100.0|86:45:56:98:2E:9F|true
+eth1|0|R4-TO-R5|100.0|5E:66:83:43:18:75|true
+ser0|4|null|100.00|400000
+#config
+hostname R4
+no interface ser0 shutdown
+interface eth1 mac-address 22:36:81:1C:3B:7D
+interface eth1 ip address 172.1.1.34 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 5C:2C:20:3E:7A:69
+interface eth0 ip address 172.1.1.37 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R3
+GuiRouter
+317,147
+true
+4
+cua0|1|null|100.00
+eth0|0|R2-TO-R3|100.0|48:83:87:97:6F:AB|true
+eth1|0|R3-TO-R8|100.0|57:3C:63:7A:81:5F|true
+ser0|4|null|100.00|400000
+#config
+hostname R3
+no interface ser0 shutdown
+interface eth1 mac-address 55:13:51:5C:A9:67
+interface eth1 ip address 172.1.1.17 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 6F:1A:BF:2C:A6:3C
+interface eth0 ip address 172.1.1.14 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R2
+GuiRouter
+240,150
+true
+4
+cua0|1|null|100.00
+eth0|0|R1-TO-R2|100.0|45:33:47:A2:17:81|true
+eth1|0|R2-TO-R3|100.0|3B:AB:71:27:7A:8C|true
+ser0|4|null|100.00|400000
+#config
+hostname R2
+no interface ser0 shutdown
+interface eth1 mac-address 4B:BA:68:BA:BA:38
+interface eth1 ip address 172.1.1.13 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address C7:27:45:89:1C:4D
+interface eth0 ip address 172.1.1.10 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+R1
+GuiRouter
+159,150
+true
+4
+cua0|1|null|100.00
+eth0|0|H1-TO-R1|100.0|82:32:89:90:72:79|true
+eth1|0|R1-TO-R2|100.0|96:51:7F:A1:23:48|true
+ser0|4|null|100.00|400000
+#config
+hostname R1
+no interface ser0 shutdown
+interface eth1 mac-address 13:97:B0:BE:90:B9
+interface eth1 ip address 172.1.1.9 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 4B:AA:B3:16:9E:6B
+interface eth0 ip address 172.1.1.1 255.255.255.248
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+pc3
+GuiPC
+884,146
+true
+2
+cua0|1|null|100.00
+eth0|0|pc3-TO-R9|100.0|26:1F:89:41:C6:50|true
+#config
+hostname pc3
+interface eth0 mac-address B9:30:1D:95:49:B4
+interface eth0 ip address 172.1.1.42 255.255.255.252
+no interface eth0 shutdown
+ip route default 0.0.0.0 172.1.1.41 eth0
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+pc2
+GuiPC
+19,233
+true
+2
+cua0|1|null|100.00
+eth0|0|pc2-TO-H1|100.0|9C:9A:77:5B:5F:48|true
+#config
+hostname pc2
+interface eth0 mac-address AA:B8:68:71:88:4C
+interface eth0 ip address 172.1.1.3 255.255.255.248
+no interface eth0 shutdown
+ip route default 0.0.0.0 172.1.1.1 eth0
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+pc1
+GuiPC
+5,88
+true
+2
+cua0|1|null|100.00
+eth0|0|pc1-TO-H1|100.0|13:83:26:48:1B:52|true
+#config
+hostname pc1
+interface eth0 mac-address BB:1D:65:70:B0:A8
+interface eth0 ip address 172.1.1.2 255.255.255.248
+no interface eth0 shutdown
+ip route default 0.0.0.0 172.1.1.1 eth0
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
+H1
+GuiHub
+73,152
+true
+5
+eth0|0|H1-TO-R1|100.0|#|false
+eth1|0|pc1-TO-H1|100.0|#|false
+eth2|0|pc2-TO-H1|100.0|#|false
+eth3|0|null|100.00|#|false
+eth4|0|null|100.00|#|false
+#config
+#endconfig
+#data
+#enddata
+R9
+GuiRouter
+816,146
+true
+4
+cua0|1|null|100.00
+eth0|0|pc3-TO-R9|100.0|4C:7A:46:56:14:5D|true
+eth1|0|R4-TO-R9|100.0|83:B0:B5:45:81:72|true
+ser0|4|null|100.00|400000
+#config
+hostname R9
+no interface ser0 shutdown
+interface eth1 mac-address 20:50:9A:67:9B:66
+interface eth1 ip address 172.1.1.38 255.255.255.252
+no interface eth1 shutdown
+interface eth0 mac-address 89:AA:8C:38:6D:2A
+interface eth0 ip address 172.1.1.41 255.255.255.252
+no interface eth0 shutdown
+clock set 00:00:00 1 1 1970
+username root javanetsim
+router ospf area0
+#endconfig
+#data
+vlan.dat
+1
+
+#enddata
